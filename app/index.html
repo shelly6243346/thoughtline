@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Studio — Thoughtline</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/brand.css" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#studio-main">Skip to studio</a>
+    <div class="mobile-nav" id="mobile-nav" aria-label="Studio sections"></div>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="../index.html">
+          <img src="../assets/logo.svg" alt="" width="36" height="36" />
+          Thoughtline
+        </a>
+        <nav class="side-nav" id="side-nav" aria-label="Studio"></nav>
+        <div class="side-foot">
+          <p>Demo mode: drafts generated locally in your browser.</p>
+          <p><a href="../index.html" style="color:#f6f1e8">Back to landing</a></p>
+        </div>
+      </aside>
+      <main class="main" id="studio-main">
+        <div class="topbar">
+          <div>
+            <h1 id="view-title">Voice Profile</h1>
+            <p class="note" id="sample-banner"></p>
+          </div>
+          <div class="row">
+            <span class="badge" id="plan-badge">Local studio</span>
+            <button class="btn btn-ghost btn-small" type="button" id="reset-sample">Reset sample data</button>
+          </div>
+        </div>
+
+        <section class="panel active" id="panel-voice" data-title="Voice Profile"></section>
+        <section class="panel" id="panel-inbox" data-title="Idea Inbox"></section>
+        <section class="panel" id="panel-studio" data-title="Post Studio"></section>
+        <section class="panel" id="panel-comments" data-title="Comment Copilot"></section>
+        <section class="panel" id="panel-calendar" data-title="Calendar"></section>
+        <section class="panel" id="panel-results" data-title="Results log"></section>
+        <section class="panel" id="panel-settings" data-title="Settings"></section>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="js/store.js"></script>
+    <script src="js/engine.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
